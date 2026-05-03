@@ -1,0 +1,1 @@
+export const BASE_URL = 'https://hospital-management-backend-h54w.onrender.com/api';
